@@ -3,7 +3,7 @@
   "repositorio": "BrunodosSantosVaz/big-bang",
   "visibilidade": "publico",
   "wiki": {
-    "base": "b5e7754e989fe054a2c9798e50fc69457251436b",
+    "base": "972cb56dc4cb221344e70ef8b0fcb155a58cb940",
     "commit": "972cb56dc4cb221344e70ef8b0fcb155a58cb940",
     "branch": "master",
     "proposta": "bigbang/proposta-310-release"
@@ -46,7 +46,8 @@
     ".bigbang/docs/decisoes/ADR-0026-orquestracao-em-python.md": "ADR-0026-orquestracao-em-python",
     "Funcionalidade-framework-pipeline": "Funcionalidade-framework-pipeline",
     "Deploy-pacotes": "Deploy-pacotes",
-    "Funcionalidade-aws": "Funcionalidade-aws"
+    "Funcionalidade-aws": "Funcionalidade-aws",
+    "PRODUTO.md": "PRODUTO"
   },
   "categorias": {
     "produto": {
