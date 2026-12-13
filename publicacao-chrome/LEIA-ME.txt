@@ -1,0 +1,43 @@
+L’ESSENTIEL — IMAGENS PARA A CHROME WEB STORE
+
+Os blocos promocionais em materiais/ já foram gerados e verificados:
+- 03-bloco-promocional-pequeno/pt-BR.png e en.png: 440 x 280, RGB 24 bits, sem alfa.
+- 04-bloco-promocional-letreiro/pt-BR.png e en.png: 1400 x 560, RGB 24 bits, sem alfa.
+
+Para gerar as capturas reais e copiar os materiais à Área de Trabalho,
+execute no terminal normal do computador:
+
+node /home/brunovaz/Projetos/lessentiel/publicacao-chrome/gerar-capturas.mjs
+
+Se renomear a pasta do projeto, ajuste o caminho no comando.
+
+Destino: Área de Trabalho/L-Essentiel — Chrome Web Store/
+
+01-capturas-localizadas/pt-BR/
+  01-leitura-e-indice.jpg
+  02-tema-sepia.jpg
+  03-tema-escuro.jpg
+  04-preferencias.jpg
+
+02-capturas-globais/
+  Os quatro arquivos equivalentes, com interface e artigo em inglês.
+
+03-bloco-promocional-pequeno/
+  pt-BR.png
+  en.png
+
+04-bloco-promocional-letreiro/
+  pt-BR.png
+  en.png
+
+Todas as capturas terão 1280 x 800 e serão JPEG RGB de 24 bits, sem alfa.
+O gerador valida dimensões, profundidade e número de canais de cada JPEG.
+Usa o pacote estável oficial 0.1.1, com verificação SHA-256, e um perfil
+temporário separado. Não acessa seu perfil pessoal, histórico ou documentos.
+Os artigos de demonstração são fictícios; a interface é renderizada pelo
+bundle publicado, sem alterar o código da extensão nem simular APIs.
+
+Capturas geradas e verificadas em 17/10/2026 após liberação das permissões.
+A pasta da Área de Trabalho contém quatro capturas em português, quatro
+em inglês e quatro blocos promocionais. Todos têm as dimensões exigidas
+e RGB de 24 bits, sem transparência.
