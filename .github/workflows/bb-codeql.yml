@@ -7,8 +7,6 @@ on:
   pull_request:
   push:
     branches: [main, develop]
-  schedule:
-    - cron: '41 6 * * 1'
 
 permissions:
   contents: read
